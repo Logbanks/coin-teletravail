@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Micro USB pour le télétravail : être bien entendu en réunion",
-      "angle": "casque, micro de table, micro-cravate, réduction du bruit",
-      "category": "Audio et visioconférence"
-    },
-    {
       "titre": "Fauteuil gaming ou chaise de bureau : lequel pour télétravailler ?",
       "angle": "différences de conception, posture, durabilité",
       "category": "Chaises et sièges"
@@ -161,6 +156,13 @@
       "category": "Audio et visioconférence",
       "publie_le": "2026-11-16",
       "fichier": "2026-11-16-webcam-externe-ou-camera-integree-que-choisir-pour-vos-visios.md"
+    },
+    {
+      "titre": "Micro USB pour le télétravail : être bien entendu en réunion",
+      "angle": "casque, micro de table, micro-cravate, réduction du bruit",
+      "category": "Audio et visioconférence",
+      "publie_le": "2026-12-06",
+      "fichier": "2026-12-06-micro-usb-pour-le-teletravail-bien-choisir-pour-etre-entendu.md"
     }
   ]
 }
