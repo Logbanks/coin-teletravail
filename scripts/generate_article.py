@@ -207,4 +207,14 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except anthropic.AuthenticationError:
+        print("CLÉ API REFUSÉE (401) : la clé ANTHROPIC_API_KEY a été supprimée, révoquée ou mal copiée. "
+              "Créez une nouvelle clé sur https://console.anthropic.com (API Keys) puis remplacez le secret "
+              "GitHub : Settings > Secrets and variables > Actions > ANTHROPIC_API_KEY > Update.", file=sys.stderr)
+        sys.exit(1)
+    except anthropic.PermissionDeniedError:
+        print("ACCÈS REFUSÉ (403) : vérifiez le compte sur https://console.anthropic.com (facturation, crédits).",
+              file=sys.stderr)
+        sys.exit(1)
