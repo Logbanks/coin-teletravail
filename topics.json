@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Fauteuil gaming ou chaise de bureau : lequel pour télétravailler ?",
-      "angle": "différences de conception, posture, durabilité",
-      "category": "Chaises et sièges"
-    },
-    {
       "titre": "Siège assis-genoux et tabouret ergonomique : pour varier les postures",
       "angle": "alternatives à la chaise classique, avantages et limites",
       "category": "Chaises et sièges"
@@ -163,6 +158,13 @@
       "category": "Audio et visioconférence",
       "publie_le": "2026-12-06",
       "fichier": "2026-12-06-micro-usb-pour-le-teletravail-bien-choisir-pour-etre-entendu.md"
+    },
+    {
+      "titre": "Fauteuil gaming ou chaise de bureau : lequel pour télétravailler ?",
+      "angle": "différences de conception, posture, durabilité",
+      "category": "Chaises et sièges",
+      "publie_le": "2026-12-07",
+      "fichier": "2026-12-07-fauteuil-gaming-ou-chaise-de-bureau-lequel-choisir-en-teletravail.md"
     }
   ]
 }
