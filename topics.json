@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Siège assis-genoux et tabouret ergonomique : pour varier les postures",
-      "angle": "alternatives à la chaise classique, avantages et limites",
-      "category": "Chaises et sièges"
-    },
-    {
       "titre": "Bureau d'angle ou bureau droit : optimiser un petit espace",
       "angle": "dimensions, circulation, rangement, choix selon la pièce",
       "category": "Bureaux"
@@ -165,6 +160,13 @@
       "category": "Chaises et sièges",
       "publie_le": "2026-12-07",
       "fichier": "2026-12-07-fauteuil-gaming-ou-chaise-de-bureau-lequel-choisir-en-teletravail.md"
+    },
+    {
+      "titre": "Siège assis-genoux et tabouret ergonomique : pour varier les postures",
+      "angle": "alternatives à la chaise classique, avantages et limites",
+      "category": "Chaises et sièges",
+      "publie_le": "2026-12-08",
+      "fichier": "2026-12-08-siege-assis-genoux-et-tabouret-ergonomique-varier-vos-postures.md"
     }
   ]
 }
