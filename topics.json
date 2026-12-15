@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Bureau d'angle ou bureau droit : optimiser un petit espace",
-      "angle": "dimensions, circulation, rangement, choix selon la pièce",
-      "category": "Bureaux"
-    },
-    {
       "titre": "Bureau pliable ou mural : télétravailler sans pièce dédiée",
       "angle": "solutions escamotables, charge, stabilité",
       "category": "Bureaux"
@@ -167,6 +162,13 @@
       "category": "Chaises et sièges",
       "publie_le": "2026-12-08",
       "fichier": "2026-12-08-siege-assis-genoux-et-tabouret-ergonomique-varier-vos-postures.md"
+    },
+    {
+      "titre": "Bureau d'angle ou bureau droit : optimiser un petit espace",
+      "angle": "dimensions, circulation, rangement, choix selon la pièce",
+      "category": "Bureaux",
+      "publie_le": "2026-12-15",
+      "fichier": "2026-12-15-bureau-d-angle-ou-bureau-droit-que-choisir-pour-un-petit-espace.md"
     }
   ]
 }
