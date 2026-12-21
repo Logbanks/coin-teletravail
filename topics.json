@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Bureau pliable ou mural : télétravailler sans pièce dédiée",
-      "angle": "solutions escamotables, charge, stabilité",
-      "category": "Bureaux"
-    },
-    {
       "titre": "Tapis anti-fatigue pour bureau debout : ce qu'il change vraiment",
       "angle": "épaisseur, matière, taille, pour qui",
       "category": "Bien-être au travail"
@@ -169,6 +164,13 @@
       "category": "Bureaux",
       "publie_le": "2026-12-15",
       "fichier": "2026-12-15-bureau-d-angle-ou-bureau-droit-que-choisir-pour-un-petit-espace.md"
+    },
+    {
+      "titre": "Bureau pliable ou mural : télétravailler sans pièce dédiée",
+      "angle": "solutions escamotables, charge, stabilité",
+      "category": "Bureaux",
+      "publie_le": "2026-12-21",
+      "fichier": "2026-12-21-bureau-pliable-ou-mural-bien-teletravailler-sans-piece-dediee.md"
     }
   ]
 }
