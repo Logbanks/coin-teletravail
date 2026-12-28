@@ -1,11 +1,6 @@
 {
   "a_faire": [
     {
-      "titre": "Tapis anti-fatigue pour bureau debout : ce qu'il change vraiment",
-      "angle": "épaisseur, matière, taille, pour qui",
-      "category": "Bien-être au travail"
-    },
-    {
       "titre": "Lampe de bureau LED : température de couleur et intensité expliquées",
       "angle": "kelvins, lumens, réglages, position sur le bureau",
       "category": "Éclairage"
@@ -171,6 +166,13 @@
       "category": "Bureaux",
       "publie_le": "2026-12-21",
       "fichier": "2026-12-21-bureau-pliable-ou-mural-bien-teletravailler-sans-piece-dediee.md"
+    },
+    {
+      "titre": "Tapis anti-fatigue pour bureau debout : ce qu'il change vraiment",
+      "angle": "épaisseur, matière, taille, pour qui",
+      "category": "Bien-être au travail",
+      "publie_le": "2026-12-28",
+      "fichier": "2026-12-28-tapis-anti-fatigue-pour-bureau-debout-ce-qu-il-change-vraiment.md"
     }
   ]
 }
